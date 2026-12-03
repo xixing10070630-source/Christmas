@@ -1,0 +1,10 @@
+{
+  "name": "Grand Luxury Interactive Christmas Tree",
+  "description": "An opulent 3D purple-and-gold interactive Christmas tree with Dual-Position morphing, custom GLSL foliage, instanced ornaments, purple spiral light garland, 10 customizable Polaroid photo ornaments, and webcam gesture Vision control.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
